@@ -1,0 +1,37 @@
+# 허준영 | AI·디지털 교육 전문 강사 — 공식 프로필 페이지
+# 검색엔진과 AI 검색·답변 엔진(ChatGPT, Perplexity, Gemini, Claude 등)의 수집을 모두 허용합니다.
+# 배포 주소가 https://teafight123456-commits.github.io/ 와 다르면 맨 아래 Sitemap 주소를 바꿔 주세요.
+
+# 모든 크롤러
+User-agent: *
+Allow: /
+
+# OpenAI — ChatGPT 학습·검색
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic — Claude
+User-agent: ClaudeBot
+Allow: /
+
+# Google AI (Gemini 등 AI 학습 제어 토큰)
+User-agent: Google-Extended
+Allow: /
+
+# Google 검색
+User-agent: Googlebot
+Allow: /
+
+# 네이버 검색
+User-agent: Yeti
+Allow: /
+
+# Sitemap 예시 (실제 배포 주소로 연결됩니다)
+Sitemap: https://teafight123456-commits.github.io/sitemap.xml
