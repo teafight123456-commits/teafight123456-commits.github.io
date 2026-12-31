@@ -141,21 +141,21 @@
           "name": "(서울·인천권) 2026년 디지털튜터 양성과정 수료",
           "credentialCategory": "교육 수료",
           "recognizedBy": { "@type": "Organization", "name": "한국과학창의재단 종합교육연수원" },
-          "description": "2026.10.05~11.22, 135시간, 2026.12.14 수료증 발급"
+          "description": "2026.10.05~11.22, 2026.12.14 수료증 발급"
         },
         {
           "@type": "EducationalOccupationalCredential",
           "name": "AI 디지털 교육 튜터 양성과정 수료",
           "credentialCategory": "교육 수료",
           "recognizedBy": { "@type": "Organization", "name": "용산여성인력개발센터" },
-          "description": "2026.06.01~08.11, 200시간, 2026.08.11 수료증 발급"
+          "description": "2026.06.01~08.11, 2026.08.11 수료증 발급"
         },
         {
           "@type": "EducationalOccupationalCredential",
           "name": "발달장애인 대상 AI 강사과정 수료",
           "credentialCategory": "교육 수료",
           "recognizedBy": { "@type": "Organization", "name": "서울특별시 50플러스재단(남부)" },
-          "description": "2026.04.07~04.30, 40시간, 2026.04.30 수료증 발급"
+          "description": "2026.04.07~04.30, 2026.04.30 수료증 발급"
         },
         {
           "@type": "EducationalOccupationalCredential",
@@ -392,7 +392,7 @@ h1,h2,h3,h4,p,figure,dl,dd,ul{margin:0}
 
 /* ── stats strip ── */
 .stats{max-width:var(--max);margin:0 auto;padding:0 24px}
-.stats-inner{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.stats-inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
 .stat{padding:24px 20px 22px;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0;padding-left:0}
 .stat-num{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:-0.03em;line-height:1;font-variant-numeric:lining-nums}
@@ -566,7 +566,6 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
   .contact-box{grid-template-columns:minmax(0,1fr);padding:34px 26px 30px;gap:28px}
   .stats-inner{grid-template-columns:repeat(2,minmax(0,1fr))}
   .stat:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}
-  .stat:nth-child(4){border-top:1px solid var(--line)}
 }
 @media (max-width:600px){
   body{font-size:16px}
@@ -695,7 +694,7 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
         <div><dt>활동 권역</dt><dd>서울 · 경기 · 전국</dd></div>
         <div><dt>소속</dt><dd>피플에듀 강사 · 디지털러닝연구소 강사</dd></div>
         <div><dt>주요 대상</dt><dd>시니어·중장년 / 아동·청소년 / 특수·복지 / 기업·기관 임직원</dd></div>
-        <div><dt>2026 누적</dt><dd>피플에듀 <b>20개 과정 · 122시간</b> (주강사·보조강사 합산)</dd></div>
+        <div><dt>2026 누적</dt><dd>피플에듀 <b>20개 과정 · 122시간</b> (주강사·협력강사 합산)</dd></div>
         <div><dt>출강 현황</dt><dd>2026년 <b>17개 학교·기관</b> + 기업 1건 + 지원·봉사 3건</dd></div>
         <div><dt>연락처</dt><dd><a href="mailto:teafight@naver.com">teafight@naver.com</a> · <a href="tel:010-6337-2166">010-6337-2166</a></dd></div>
       </dl>
@@ -705,10 +704,9 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
   <!-- ══════════ STATS ══════════ -->
   <section class="stats" aria-label="한눈에 보는 주요 수치">
     <div class="stats-inner">
-      <div class="stat"><div class="stat-num">122<small>시간</small></div><div class="stat-label">2026년 피플에듀 누적 강의<br>(20개 과정, 주강사·보조강사 합산)</div></div>
+      <div class="stat"><div class="stat-num">122<small>시간</small></div><div class="stat-label">2026년 피플에듀 누적 강의<br>(20개 과정, 주강사·협력강사 합산)</div></div>
       <div class="stat"><div class="stat-num">17<small>곳</small></div><div class="stat-label">2026년 출강한 학교·기관<br>(기업 1건·지원·봉사 3건 별도)</div></div>
       <div class="stat"><div class="stat-num">4<small>개</small></div><div class="stat-label">대상별 강의 가능 트랙<br>(시니어·아동청소년·특수복지·기업)</div></div>
-      <div class="stat"><div class="stat-num">135<small>시간</small></div><div class="stat-label">디지털튜터 양성과정 수료<br>(한국과학창의재단, 2026)</div></div>
     </div>
   </section>
 
@@ -898,7 +896,7 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
       <div class="eb-stats">
         <div class="eb-stat"><b>20개 과정</b><span>누적 과정 수</span></div>
         <div class="eb-stat"><b>122시간</b><span>총 강의 시간</span></div>
-        <div class="eb-stat"><b>주강사 · 보조강사</b><span>합산 122시간</span></div>
+        <div class="eb-stat"><b>주강사 · 협력강사</b><span>합산 122시간</span></div>
       </div>
     </div>
 
@@ -990,15 +988,15 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
         <ul class="cred-list">
           <li>
             <div class="ttl">한국과학창의재단 종합교육연수원<br>「(서울·인천권) 2026년 디지털튜터 양성과정」 수료</div>
-            <div class="meta">2026.10.05~11.22 · <span class="hl">135시간</span> · 수료증 발급 2026.12.14</div>
+            <div class="meta">2026.10.05~11.22 · 수료증 발급 2026.12.14</div>
           </li>
           <li>
             <div class="ttl">용산여성인력개발센터<br>「AI 디지털 교육 튜터 양성과정」 수료</div>
-            <div class="meta">2026.06.01~08.11 · <span class="hl">200시간</span> · 수료증 발급 2026.08.11</div>
+            <div class="meta">2026.06.01~08.11 · 수료증 발급 2026.08.11</div>
           </li>
           <li>
             <div class="ttl">서울특별시 50플러스재단(남부)<br>「발달장애인 대상 AI 강사과정」 수료</div>
-            <div class="meta">2026.04.07~04.30 · <span class="hl">40시간</span> · 수료증 발급 2026.04.30 · 중장년취업사관학교 취업훈련 속성반</div>
+            <div class="meta">2026.04.07~04.30 · 수료증 발급 2026.04.30 · 중장년취업사관학교 취업훈련 속성반</div>
           </li>
           <li>
             <div class="ttl">AI 윤리 과정</div>
