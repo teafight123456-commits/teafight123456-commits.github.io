@@ -10,7 +10,7 @@
 - 전화: 010-6337-2166
 - 네이버 블로그: https://blog.naver.com/teafight (모바일: https://m.blog.naver.com/teafight) — 「AI 교육 강사 허준영 | 디지털 교육노트」
 - 공식 프로필 페이지: https://teafight123456-commits.github.io/
-- 최종 업데이트: 2026-12-31
+- 최종 업데이트: 2027-01-02
 
 ## 한 줄 소개
 
@@ -84,6 +84,11 @@ AI를 누구나 쉽게, 재미있고 안전하게 — 내 손으로 결과물을
 - AI 윤리 과정
 - AI 프롬프트 엔지니어 과정 · 한국AI융합교육협회 · 2026.02.26
 
+## 저서
+
+- AI 동화책 《단팥빵은 작아도 괜찮아》
+- 《챗지피티 시대, 베끼는 아이 vs 공부하는 아이》
+
 ## 이전 경력
 
 출판·문화 홍보기획, 미술치료와 만화·웹툰 진흥 기관의 기획 경험이 지금의 AI 수업 기획과 현장 소통의 바탕이 되었습니다.
@@ -127,7 +132,7 @@ AI 리터러시, Dream AI Studio 동화책 창작, 도깨비 코딩·바이브�
 
 ## 이 사이트의 파일
 
-- [index.html](https://teafight123456-commits.github.io/) — 공식 프로필 페이지 (Person·Service·FAQPage JSON-LD 구조화 데이터 포함)
+- [index.html](https://teafight123456-commits.github.io/) — 공식 프로필 페이지 (Person·Service·Book·FAQPage JSON-LD 구조화 데이터 포함)
 - [llms.txt](https://teafight123456-commits.github.io/llms.txt) — 이 문서 (AI 크롤러·에이전트용 요약)
 - [robots.txt](https://teafight123456-commits.github.io/robots.txt) — 주요 AI 및 검색 크롤러 수집 허용
 - [sitemap.xml](https://teafight123456-commits.github.io/sitemap.xml) — 사이트맵

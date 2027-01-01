@@ -90,6 +90,10 @@
         { "@type": "AdministrativeArea", "name": "경기도" },
         { "@type": "Country", "name": "대한민국" }
       ],
+      "authorOf": [
+        { "@id": "https://teafight123456-commits.github.io/#book-danpatbbang" },
+        { "@id": "https://teafight123456-commits.github.io/#book-chatgpt-study" }
+      ],
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "명지대학교 통합치료대학원 표현예술치료학과 (석사, 2021.3~2023.8)" },
         { "@type": "CollegeOrUniversity", "name": "한양사이버대학교 미술치료학과 (2019.3~2021.2)" },
@@ -231,6 +235,21 @@
           }
         ]
       }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://teafight123456-commits.github.io/#book-danpatbbang",
+      "name": "단팥빵은 작아도 괜찮아",
+      "genre": "AI 동화책",
+      "inLanguage": "ko",
+      "author": { "@id": "https://teafight123456-commits.github.io/#person" }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://teafight123456-commits.github.io/#book-chatgpt-study",
+      "name": "챗지피티 시대, 베끼는 아이 vs 공부하는 아이",
+      "inLanguage": "ko",
+      "author": { "@id": "https://teafight123456-commits.github.io/#person" }
     },
     {
       "@type": "FAQPage",
@@ -497,6 +516,21 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
 .cred-list .meta{font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:2px}
 .cred-list .hl{display:inline-block;background:var(--accent-soft);color:var(--accent-ink);border-radius:5px;padding:0 5px;font-weight:700}
 
+/* ── books ── */
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.book-card{position:relative;display:grid;grid-template-columns:98px minmax(0,1fr);gap:24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 26px 26px 24px;overflow:hidden}
+.book-card::before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,var(--accent),rgba(180,80,46,0))}
+.book-card.b2::before{background:linear-gradient(90deg,var(--forest),rgba(29,75,67,0))}
+.book-cover{position:relative;width:98px;aspect-ratio:3/4;border-radius:3px 10px 10px 3px;background:linear-gradient(150deg,#B4502E 0%,#84361A 100%);color:#F6F1E8;display:flex;flex-direction:column;justify-content:space-between;padding:12px 10px 11px 16px;box-shadow:0 16px 26px -16px rgba(24,32,47,.6);overflow:hidden}
+.book-cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:rgba(0,0,0,.16)}
+.book-card.b2 .book-cover{background:linear-gradient(150deg,#22564C 0%,#143730 100%)}
+.book-cover .bk-no{font-family:var(--serif);font-style:italic;font-size:13px;letter-spacing:.04em;opacity:.88;line-height:1}
+.book-cover svg{width:30px;height:30px;opacity:.92;margin:0 auto}
+.book-cover .bk-label{font-size:9.5px;letter-spacing:.12em;font-weight:700;text-transform:uppercase;opacity:.85;line-height:1.3}
+.book-body{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.book-cat{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--accent-ink);background:var(--accent-soft);border-radius:6px;padding:2px 8px;line-height:1.6}
+.book-title{font-family:var(--serif);font-size:clamp(20px,2.1vw,25px);font-weight:700;letter-spacing:-0.03em;line-height:1.42;margin:0;word-break:keep-all}
+
 /* ── FAQ ── */
 .faq{display:grid;gap:10px}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0;overflow:hidden}
@@ -558,6 +592,7 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
   .archive-grid{grid-template-columns:minmax(0,1fr);gap:28px}
   .cred-grid{grid-template-columns:minmax(0,1fr)}
   .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .books{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:860px){
   .strengths{grid-template-columns:minmax(0,1fr)}
@@ -602,6 +637,12 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
   .exp-banner .eb-big{font-size:26px}
   .exp-card{padding:20px 18px 16px}
   .cred-card{padding:20px 18px 16px}
+  .book-card{grid-template-columns:74px minmax(0,1fr);gap:16px;padding:20px 18px 20px 18px;border-radius:18px}
+  .book-cover{width:74px;padding:10px 7px 9px 12px}
+  .book-cover .bk-no{font-size:11px}
+  .book-cover svg{width:24px;height:24px}
+  .book-cover .bk-label{font-size:8px;letter-spacing:.08em}
+  .book-title{font-size:20px;line-height:1.4}
   .faq summary{padding:16px 16px;font-size:15px}
   .faq .faq-a{padding:0 16px 18px 40px}
   .c-link{font-size:18px}
@@ -635,6 +676,7 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
       <a href="#field-notes">현장 기록</a>
       <a href="#experience">출강 이력</a>
       <a href="#credentials">자격·학력</a>
+      <a href="#books">저서</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">문의</a>
     </nav>
@@ -677,7 +719,7 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
       </div>
       <p class="hero-note">
         <span>AI 검색·에이전트용 요약: <a href="./llms.txt">llms.txt 보기</a></span>
-        <span>최종 업데이트 2026.12.31</span>
+        <span>최종 업데이트 2027.01.02</span>
       </p>
     </div>
   </section>
@@ -1010,10 +1052,42 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
     </div>
   </section>
 
+  <!-- ══════════ 06 BOOKS ══════════ -->
+  <section class="section" id="books" aria-labelledby="h-books">
+    <div class="section-head">
+      <p class="kicker"><span class="no">06</span> Books &amp; Publications</p>
+      <h2 id="h-books">저서</h2>
+      <p class="section-lead">허준영 강사의 저서 2권입니다.</p>
+    </div>
+    <div class="books">
+      <article class="book-card">
+        <div class="book-cover" aria-hidden="true">
+          <span class="bk-no">01</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.3 5 8 4.5 5 4.8v12.4c3-.3 5.3.2 7 1.7 1.7-1.5 4-2 7-1.7V4.8c-3-.3-5.3.2-7 1.7Z"/><path d="M12 6.5v12.4"/><path d="M8 9.4c1 .1 1.9.4 2.6.9M8 12.2c1 .1 1.9.4 2.6.9M16 9.4c-1 .1-1.9.4-2.6.9"/></svg>
+          <span class="bk-label">AI 동화책</span>
+        </div>
+        <div class="book-body">
+          <h3 class="book-title">《단팥빵은 작아도 괜찮아》</h3>
+          <span class="book-cat">AI 동화책</span>
+        </div>
+      </article>
+      <article class="book-card b2">
+        <div class="book-cover" aria-hidden="true">
+          <span class="bk-no">02</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5 2.5 9Z"/><path d="M6.5 11.2v4.3c1.6 1.3 3.5 2 5.5 2s3.9-.7 5.5-2v-4.3"/><path d="M21.5 9v5"/></svg>
+          <span class="bk-label">Books</span>
+        </div>
+        <div class="book-body">
+          <h3 class="book-title">《챗지피티 시대, 베끼는 아이 vs 공부하는 아이》</h3>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- ══════════ PREVIOUS CAREER ══════════ -->
   <section class="section" id="career" aria-labelledby="h-career">
     <div class="section-head">
-      <p class="kicker"><span class="no">06</span> Previous Background</p>
+      <p class="kicker"><span class="no">07</span> Previous Background</p>
       <h2 id="h-career">이전 경력</h2>
       <p class="section-lead">출판·문화 홍보기획, 미술치료와 만화·웹툰 진흥 기관의 기획 경험이 지금의 AI 수업 기획과 현장 소통의 바탕이 되었습니다.</p>
     </div>
@@ -1022,7 +1096,7 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
   <!-- ══════════ FAQ ══════════ -->
   <section class="section" id="faq" aria-labelledby="h-faq">
     <div class="section-head">
-      <p class="kicker"><span class="no">07</span> FAQ</p>
+      <p class="kicker"><span class="no">08</span> FAQ</p>
       <h2 id="h-faq">담당자가 자주 묻는 질문</h2>
       <p class="section-lead">기관 담당자와 AI 검색이 자주 묻는 질문 6가지입니다. 모든 답변은 아래에 펼쳐져 있습니다.</p>
     </div>
@@ -1058,7 +1132,7 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
   <section class="section" id="contact" aria-labelledby="h-contact">
     <div class="contact-box">
       <div>
-        <p class="kicker"><span class="no">08</span> Contact</p>
+        <p class="kicker"><span class="no">09</span> Contact</p>
         <h2 id="h-contact">강의 문의</h2>
         <p class="lead">기관명, 교육 대상과 인원, 희망 일시·장소, 원하는 주제를 알려 주시면 현장에 맞는 커리큘럼과 일정을 제안드립니다.</p>
 
@@ -1127,7 +1201,7 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
     <a href="https://blog.naver.com/teafight" target="_blank" rel="noopener">네이버 블로그</a>
     <a href="mailto:teafight@naver.com">teafight@naver.com</a>
   </div>
-  <p class="footer-note">이 페이지는 검색엔진과 AI 검색·에이전트가 정보를 정확히 읽을 수 있도록 구조화 데이터(JSON-LD: Person · Service · FAQPage)와 llms.txt를 함께 제공합니다. 최종 업데이트 2026.12.31.</p>
+  <p class="footer-note">이 페이지는 검색엔진과 AI 검색·에이전트가 정보를 정확히 읽을 수 있도록 구조화 데이터(JSON-LD: Person · Service · Book · FAQPage)와 llms.txt를 함께 제공합니다. 최종 업데이트 2027.01.02.</p>
 </footer>
 
 <script>
