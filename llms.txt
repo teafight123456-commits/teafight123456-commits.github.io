@@ -86,8 +86,16 @@ AI를 누구나 쉽게, 재미있고 안전하게 — 내 손으로 결과물을
 
 ## 저서
 
-- AI 동화책 《단팥빵은 작아도 괜찮아》
-- 《챗지피티 시대, 베끼는 아이 vs 공부하는 아이》
+1. AI 동화책 《단팥빵은 작아도 괜찮아》
+   - 출판사: 부크크(BOOKK) · 형태: 전자도서(PDF · 3.87MB) · 가격: 4,500원 · ISBN 9791112235046 · 출판일 2026.07.10 · 연령 전연령
+   - 소개: 작은 단팥빵 단콩이가 자신을 있는 그대로 사랑하게 되는 과정을 담은 따뜻한 그림동화.
+   - 표지 이미지: https://teafight123456-commits.github.io/book-cover-01.jpg
+   - 판매 페이지: https://bookk.co.kr/bookStore/6a4f78a8531e8c373d836d45
+2. 《챗GPT 시대, 베끼는 아이 VS 공부하는 아이》 — 사교육비 0원으로 초등 AI 튜터 세팅하기
+   - 출판사: 유페이퍼 · 형태: 전자도서(PDF · 66p) · 가격: 5,000원 · ISBN 9791144413214 · 출판일 2026.08.28
+   - 소개: “남들은 챗GPT로 혼자 공부한다는데, 왜 우리 아이는 베끼기만 할까?” 사교육비 0원으로 초등 자녀의 AI 튜터 환경을 세팅하는 방법을 담은 전자책.
+   - 표지 이미지: https://teafight123456-commits.github.io/book-cover-02.jpg
+   - 판매 페이지: https://teafight.upaper.kr/content/1221571
 
 ## 이전 경력
 
@@ -138,4 +146,6 @@ AI 리터러시, Dream AI Studio 동화책 창작, 도깨비 코딩·바이브�
 - [sitemap.xml](https://teafight123456-commits.github.io/sitemap.xml) — 사이트맵
 - [assets/profile-portrait.jpg](https://teafight123456-commits.github.io/assets/profile-portrait.jpg) — 프로필 사진
 - [assets/og-image.png](https://teafight123456-commits.github.io/assets/og-image.png) — 공유용 대표 이미지
+- [book-cover-01.jpg](https://teafight123456-commits.github.io/book-cover-01.jpg) — 《단팥빵은 작아도 괜찮아》 표지 이미지
+- [book-cover-02.jpg](https://teafight123456-commits.github.io/book-cover-02.jpg) — 《챗GPT 시대, 베끼는 아이 VS 공부하는 아이》 표지 이미지
 - assets/blog-thumb-01.jpg ~ assets/blog-thumb-09.jpg — 네이버 블로그 「AI 교육현장」 최신 강의 후기 대표 썸네일 9장 (공식 프로필 「현장 강의 기록 · 블로그 아카이브」 3×3 갤러리, 각 카드에서 해당 블로그 글로 연결)

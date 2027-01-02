@@ -34,7 +34,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2318202F'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23E8DCC8' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23B4502E'/%3E%3C/svg%3E">
 <link rel="alternate" type="text/plain" href="./llms.txt" title="AI용 요약(llms.txt)">
 
-<!-- 구조화 데이터(JSON-LD): Person + Service + FAQPage.
+<!-- 구조화 데이터(JSON-LD): Person + Service + Book + FAQPage.
      배포 주소가 https://teafight123456-commits.github.io/ 와 다르면 아래 @id·url 도 같은 주소로 바꿔 주세요. -->
 <script type="application/ld+json">
 {
@@ -241,15 +241,43 @@
       "@id": "https://teafight123456-commits.github.io/#book-danpatbbang",
       "name": "단팥빵은 작아도 괜찮아",
       "genre": "AI 동화책",
+      "bookFormat": "https://schema.org/EBook",
       "inLanguage": "ko",
-      "author": { "@id": "https://teafight123456-commits.github.io/#person" }
+      "author": { "@id": "https://teafight123456-commits.github.io/#person" },
+      "publisher": { "@type": "Organization", "name": "부크크(BOOKK)" },
+      "isbn": "9791112235046",
+      "datePublished": "2026-07-10",
+      "image": "https://teafight123456-commits.github.io/book-cover-01.jpg",
+      "url": "https://bookk.co.kr/bookStore/6a4f78a8531e8c373d836d45",
+      "description": "“작아도 괜찮아. 나는 나대로 특별하니까.” 작은 단팥빵 단콩이가 자신을 있는 그대로 사랑하게 되는 과정을 담은 따뜻한 그림동화. 전연령.",
+      "offers": {
+        "@type": "Offer",
+        "price": "4500",
+        "priceCurrency": "KRW",
+        "url": "https://bookk.co.kr/bookStore/6a4f78a8531e8c373d836d45"
+      }
     },
     {
       "@type": "Book",
       "@id": "https://teafight123456-commits.github.io/#book-chatgpt-study",
-      "name": "챗지피티 시대, 베끼는 아이 vs 공부하는 아이",
+      "name": "챗GPT 시대, 베끼는 아이 VS 공부하는 아이",
+      "alternativeHeadline": "사교육비 0원으로 초등 AI 튜터 세팅하기",
+      "genre": "자녀 AI 학습",
+      "bookFormat": "https://schema.org/EBook",
       "inLanguage": "ko",
-      "author": { "@id": "https://teafight123456-commits.github.io/#person" }
+      "author": { "@id": "https://teafight123456-commits.github.io/#person" },
+      "publisher": { "@type": "Organization", "name": "유페이퍼" },
+      "isbn": "9791144413214",
+      "datePublished": "2026-08-28",
+      "image": "https://teafight123456-commits.github.io/book-cover-02.jpg",
+      "url": "https://teafight.upaper.kr/content/1221571",
+      "description": "“남들은 챗GPT로 혼자 공부한다는데, 왜 우리 아이는 베끼기만 할까?” 사교육비 0원으로 초등 자녀의 AI 튜터 환경을 세팅하는 방법을 담은 전자책(66쪽).",
+      "offers": {
+        "@type": "Offer",
+        "price": "5000",
+        "priceCurrency": "KRW",
+        "url": "https://teafight.upaper.kr/content/1221571"
+      }
     },
     {
       "@type": "FAQPage",
@@ -518,18 +546,31 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
 
 /* ── books ── */
 .books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.book-card{position:relative;display:grid;grid-template-columns:98px minmax(0,1fr);gap:24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 26px 26px 24px;overflow:hidden}
-.book-card::before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,var(--accent),rgba(180,80,46,0))}
+.book-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease}
+.book-card::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;z-index:2;pointer-events:none;background:linear-gradient(90deg,var(--accent),rgba(180,80,46,0))}
 .book-card.b2::before{background:linear-gradient(90deg,var(--forest),rgba(29,75,67,0))}
-.book-cover{position:relative;width:98px;aspect-ratio:3/4;border-radius:3px 10px 10px 3px;background:linear-gradient(150deg,#B4502E 0%,#84361A 100%);color:#F6F1E8;display:flex;flex-direction:column;justify-content:space-between;padding:12px 10px 11px 16px;box-shadow:0 16px 26px -16px rgba(24,32,47,.6);overflow:hidden}
-.book-cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:rgba(0,0,0,.16)}
-.book-card.b2 .book-cover{background:linear-gradient(150deg,#22564C 0%,#143730 100%)}
-.book-cover .bk-no{font-family:var(--serif);font-style:italic;font-size:13px;letter-spacing:.04em;opacity:.88;line-height:1}
-.book-cover svg{width:30px;height:30px;opacity:.92;margin:0 auto}
-.book-cover .bk-label{font-size:9.5px;letter-spacing:.12em;font-weight:700;text-transform:uppercase;opacity:.85;line-height:1.3}
-.book-body{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.book-card:hover{border-color:var(--line-2);box-shadow:0 26px 44px -30px rgba(24,32,47,.5);transform:translateY(-3px)}
+.book-link{display:flex;flex-direction:column;height:100%;padding:22px 24px 24px;text-decoration:none;color:inherit}
+.book-link:focus-visible{outline:2px solid var(--accent);outline-offset:-4px;border-radius:20px}
+.book-stage{position:relative;display:flex;align-items:center;justify-content:center;height:300px;padding:20px;border-radius:16px;background:radial-gradient(120% 130% at 50% 0%,#FAF0E6 0%,#F1DFCF 100%);overflow:hidden}
+.book-card.b2 .book-stage{background:radial-gradient(120% 130% at 50% 0%,#EAF2EF 0%,#D5E4DF 100%)}
+.book-cover{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;border-radius:6px;border:1px solid rgba(24,32,47,.1);background:#FFFFFF;box-shadow:0 24px 36px -22px rgba(24,32,47,.6),0 6px 14px -8px rgba(24,32,47,.28)}
+.book-body{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0;padding-top:20px}
 .book-cat{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--accent-ink);background:var(--accent-soft);border-radius:6px;padding:2px 8px;line-height:1.6}
+.book-card.b2 .book-cat{color:var(--forest);background:var(--forest-soft)}
 .book-title{font-family:var(--serif);font-size:clamp(20px,2.1vw,25px);font-weight:700;letter-spacing:-0.03em;line-height:1.42;margin:0;word-break:keep-all}
+.book-sub{margin:0;font-size:14.5px;font-weight:700;line-height:1.5;letter-spacing:-0.01em;color:var(--forest);word-break:keep-all}
+.book-desc{margin:0;font-size:13.5px;line-height:1.65;color:var(--ink-2);word-break:keep-all}
+.book-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 16px;width:100%;margin:8px 0 0;padding:14px 0 0;border-top:1px dashed var(--line)}
+.book-meta div{display:flex;flex-direction:column;gap:1px;min-width:0}
+.book-meta dt{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--muted);line-height:1.4}
+.book-meta dd{margin:0;font-size:13.5px;font-weight:600;line-height:1.5;color:var(--ink);word-break:keep-all}
+.book-meta .price dd{color:var(--accent);font-weight:800}
+.book-card.b2 .book-meta .price dd{color:var(--forest)}
+.book-cta{display:inline-flex;align-items:center;gap:5px;margin-top:12px;padding:9px 16px;border-radius:999px;background:var(--accent);color:#FFF8F1;font-size:13.5px;font-weight:700;letter-spacing:-0.01em;line-height:1.35;transition:background .2s ease}
+.book-card.b2 .book-cta{background:var(--forest)}
+.book-card:hover .book-cta{background:var(--accent-ink)}
+.book-card.b2:hover .book-cta{background:#143730}
 
 /* ── FAQ ── */
 .faq{display:grid;gap:10px}
@@ -637,12 +678,12 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
   .exp-banner .eb-big{font-size:26px}
   .exp-card{padding:20px 18px 16px}
   .cred-card{padding:20px 18px 16px}
-  .book-card{grid-template-columns:74px minmax(0,1fr);gap:16px;padding:20px 18px 20px 18px;border-radius:18px}
-  .book-cover{width:74px;padding:10px 7px 9px 12px}
-  .book-cover .bk-no{font-size:11px}
-  .book-cover svg{width:24px;height:24px}
-  .book-cover .bk-label{font-size:8px;letter-spacing:.08em}
+  .book-link{padding:16px 16px 20px}
+  .book-stage{height:236px;padding:14px;border-radius:14px}
+  .book-body{padding-top:16px}
   .book-title{font-size:20px;line-height:1.4}
+  .book-meta{gap:8px 12px;padding-top:12px}
+  .book-meta dd{font-size:13px}
   .faq summary{padding:16px 16px;font-size:15px}
   .faq .faq-a{padding:0 16px 18px 40px}
   .c-link{font-size:18px}
@@ -1057,29 +1098,49 @@ a.shot:hover .shot-title{color:var(--accent-ink)}
     <div class="section-head">
       <p class="kicker"><span class="no">06</span> Books &amp; Publications</p>
       <h2 id="h-books">저서</h2>
-      <p class="section-lead">허준영 강사의 저서 2권입니다.</p>
+      <p class="section-lead">허준영 강사의 저서 2권입니다.<br>카드를 누르면 각 판매 페이지가 새 창으로 열립니다.</p>
     </div>
     <div class="books">
       <article class="book-card">
-        <div class="book-cover" aria-hidden="true">
-          <span class="bk-no">01</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.3 5 8 4.5 5 4.8v12.4c3-.3 5.3.2 7 1.7 1.7-1.5 4-2 7-1.7V4.8c-3-.3-5.3.2-7 1.7Z"/><path d="M12 6.5v12.4"/><path d="M8 9.4c1 .1 1.9.4 2.6.9M8 12.2c1 .1 1.9.4 2.6.9M16 9.4c-1 .1-1.9.4-2.6.9"/></svg>
-          <span class="bk-label">AI 동화책</span>
-        </div>
-        <div class="book-body">
-          <h3 class="book-title">《단팥빵은 작아도 괜찮아》</h3>
-          <span class="book-cat">AI 동화책</span>
-        </div>
+        <a class="book-link" href="https://bookk.co.kr/bookStore/6a4f78a8531e8c373d836d45" target="_blank" rel="noopener noreferrer">
+          <div class="book-stage">
+            <img class="book-cover" src="./book-cover-01.jpg" alt="《단팥빵은 작아도 괜찮아》 표지 — 빵집 앞에 서 있는 작은 단팥빵 단콩이" width="1200" height="676" decoding="async">
+          </div>
+          <div class="book-body">
+            <span class="book-cat">AI 동화책</span>
+            <h3 class="book-title">《단팥빵은 작아도 괜찮아》</h3>
+            <p class="book-desc">작은 단팥빵 단콩이가 자신을 있는 그대로 사랑하게 되는 과정을 담은 따뜻한 그림동화.</p>
+            <dl class="book-meta">
+              <div><dt>출판사</dt><dd>부크크(BOOKK)</dd></div>
+              <div><dt>출판일</dt><dd>2026.07.10</dd></div>
+              <div><dt>형태</dt><dd>전자도서 (PDF · 3.87MB)</dd></div>
+              <div class="price"><dt>가격</dt><dd>4,500원</dd></div>
+              <div><dt>ISBN</dt><dd>9791112235046</dd></div>
+              <div><dt>연령</dt><dd>전연령</dd></div>
+            </dl>
+            <span class="book-cta">부크크에서 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
       </article>
       <article class="book-card b2">
-        <div class="book-cover" aria-hidden="true">
-          <span class="bk-no">02</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5 2.5 9Z"/><path d="M6.5 11.2v4.3c1.6 1.3 3.5 2 5.5 2s3.9-.7 5.5-2v-4.3"/><path d="M21.5 9v5"/></svg>
-          <span class="bk-label">Books</span>
-        </div>
-        <div class="book-body">
-          <h3 class="book-title">《챗지피티 시대, 베끼는 아이 vs 공부하는 아이》</h3>
-        </div>
+        <a class="book-link" href="https://teafight.upaper.kr/content/1221571" target="_blank" rel="noopener noreferrer">
+          <div class="book-stage">
+            <img class="book-cover" src="./book-cover-02.jpg" alt="《챗GPT 시대, 베끼는 아이 VS 공부하는 아이》 표지 — 노트북을 앞에 두고 이야기하는 두 아이" width="600" height="856" decoding="async">
+          </div>
+          <div class="book-body">
+            <span class="book-cat">학부모 AI 가이드</span>
+            <h3 class="book-title">《챗GPT 시대, 베끼는 아이 VS 공부하는 아이》</h3>
+            <p class="book-sub">사교육비 0원으로 초등 AI 튜터 세팅하기</p>
+            <dl class="book-meta">
+              <div><dt>출판사</dt><dd>유페이퍼</dd></div>
+              <div><dt>출판일</dt><dd>2026.08.28</dd></div>
+              <div><dt>형태</dt><dd>전자도서 (PDF · 66p)</dd></div>
+              <div class="price"><dt>가격</dt><dd>5,000원</dd></div>
+              <div><dt>ISBN</dt><dd>9791144413214</dd></div>
+            </dl>
+            <span class="book-cta">유페이퍼에서 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
       </article>
     </div>
   </section>
